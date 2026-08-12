@@ -1,0 +1,40 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local Python environments
+.venv/
+venv/
+env/
+
+# PyInstaller build products
+build/
+dist/
+pyinstaller-build/
+*.manifest
+
+# Generated release artifacts
+outputs/*.exe
+outputs/*.zip
+
+# HID captures and device-specific backups
+work/k619-controller/captures/
+work/k619-controller/backup/
+
+# Runtime and diagnostic files
+*.log
+*.tmp
+*.bak
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
